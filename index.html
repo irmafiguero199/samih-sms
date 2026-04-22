@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SamihSMS — Virtual Phone Numbers for SMS Verification</title>
+  <meta name="description" content="Get instant virtual phone numbers for SMS verification. WhatsApp, Telegram, Discord, Facebook and 200+ services supported." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container nav-inner">
+    <div class="logo">Samih<span>SMS</span></div>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#order" class="btn-nav">Buy Number</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container hero-inner">
+    <div class="badge">⚡ Instant Delivery</div>
+    <h1>Virtual Numbers for<br /><span>SMS Verification</span></h1>
+    <p>Get a real phone number in seconds. Verify any app without using your personal number.</p>
+    <a href="#order" class="btn-primary">Get a Number Now</a>
+    <div class="hero-stats">
+      <div class="stat"><strong>200+</strong><span>Services</span></div>
+      <div class="stat"><strong>50+</strong><span>Countries</span></div>
+      <div class="stat"><strong>24/7</strong><span>Available</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- POPULAR SERVICES -->
+<section id="services" class="section">
+  <div class="container">
+    <h2 class="section-title">Popular Services</h2>
+    <p class="section-sub">Click a service to order instantly</p>
+    <div class="services-grid" id="servicesGrid">
+      <!-- Loaded by JS -->
+      <div class="service-card skeleton"></div>
+      <div class="service-card skeleton"></div>
+      <div class="service-card skeleton"></div>
+      <div class="service-card skeleton"></div>
+      <div class="service-card skeleton"></div>
+      <div class="service-card skeleton"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER SECTION -->
+<section id="order" class="section section-dark">
+  <div class="container">
+    <h2 class="section-title">Order a Number</h2>
+    <p class="section-sub">Fill the form below to get your virtual number instantly</p>
+    <div class="order-box">
+      <div class="form-group">
+        <label>Select Service</label>
+        <select id="selectService">
+          <option value="">-- Choose a service --</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Select Country</label>
+        <select id="selectCountry">
+          <option value="">-- Choose a country --</option>
+        </select>
+      </div>
+      <button class="btn-primary btn-full" id="btnOrder">
+        <span id="btnText">Get Number</span>
+        <span id="btnSpinner" class="spinner hidden"></span>
+      </button>
+
+      <!-- RESULT -->
+      <div id="orderResult" class="order-result hidden">
+        <div class="result-number">
+          <span class="result-label">Your Number</span>
+          <span id="resultNumber" class="result-value"></span>
+          <button class="btn-copy" id="btnCopy">Copy</button>
+        </div>
+        <div class="sms-box" id="smsBox">
+          <div class="sms-waiting">
+            <div class="pulse-dot"></div>
+            <span>Waiting for SMS...</span>
+          </div>
+          <div id="smsMessage" class="sms-message hidden"></div>
+        </div>
+        <button class="btn-secondary" id="btnCheck">Check SMS Again</button>
+      </div>
+
+      <!-- ERROR -->
+      <div id="orderError" class="order-error hidden"></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="section">
+  <div class="container">
+    <h2 class="section-title">How It Works</h2>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Choose Service</h3>
+        <p>Select the app you want to verify (WhatsApp, Telegram, etc.)</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Get Your Number</h3>
+        <p>We instantly assign you a real virtual phone number</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Receive SMS</h3>
+        <p>Enter the number in the app and receive the verification code here</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="logo">Samih<span>SMS</span></div>
+    <p>© 2026 SamihSMS. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
