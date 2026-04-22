@@ -4,7 +4,7 @@
 // ====================================================
 
 const CONFIG = {
-  API_KEY: 'YOUR_SMSPOOL_API_KEY',
+  API_KEY: 'cTDPz80QGvrzIg7X6vnUfbBhFFrLl7Xy',
   BASE_URL: 'https://api.smspool.net',
   PROXY: 'https://api.allorigins.win/raw?url=', // CORS proxy for GitHub Pages
 };
